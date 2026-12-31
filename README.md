@@ -1,5 +1,5 @@
 # Project Dreamcore (Phone & PC Edition)
-
+All current projects are compressed into a PC game file. 
 Welcome! This game is available for both **Phones (Touch Controls)** and **Computers (Keyboard & Mouse)**.
 It works directly in any web browser **offline (without internet)**.
 
